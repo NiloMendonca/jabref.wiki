@@ -1,4 +1,4 @@
-## Tabela de decisões condições
+## Tabela de decisões/condições
 
 | D | Condição | Situação para true | Situação para false |
 |--|--|--|--|
