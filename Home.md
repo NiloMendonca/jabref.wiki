@@ -16,12 +16,12 @@
 |Teste| Caso de teste | Entrada | Saída esperada |
 |--|--|--|--|
 |getDefaultGroupColorsTest| 1 | - | Color.web("#8a8a8a") |
-|findIconTest| 2 | code = "MOLECULE", color = Color.web("#8a8a8a") | Optional[org.jabref.gui.icon.InternalMaterialDesignIcon@ |
+|findIconTest| 2 | code = "MOLECULE", color = Color.web("#8a8a8a") | startsWith("Optional[org.jabref.gui.icon.InternalMaterialDesignIcon@") |
 |findIconTest| 3 | code = "", color = Color.web("#8a8a8a") | Optional.empty |
 |findIconTest| 4 | code = "MOLECULE", color = null | NullPointerException |
 |findIconTest| 5 | code = null, color = null | NullPointerException |
-|getIconUrlTest| 6 | name = "teste" | "/external/red.png" |
-|getIconUrlTest| 7 | name = "jabrefIcon16" | "/external/JabRef-icon-16.png" |
+|getIconUrlTest| 6 | name = "teste" | endsWith("/external/red.png") |
+|getIconUrlTest| 7 | name = "jabrefIcon16" | endsWith("/external/JabRef-icon-16.png") |
 
 ### JabRefIkonHandler
 
@@ -38,6 +38,7 @@
 - jabref/src/test/java/org/jabref/gui/icon/JabRefIkonHandlerTest.java 
 
 |Teste| Caso de teste | Entrada | Saída esperada |
+|--|--|--|--|
 |supportsTest|1|null|false|
 |supportsTest|2|"jab"|false|
 |supportsTest|3|"jab-123"|true|
