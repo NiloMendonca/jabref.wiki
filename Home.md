@@ -9,7 +9,7 @@
 |getIconUrlTest| 106 | !KEY_TO_ICON.containsKey(key) | Se não tiver nenhum ícone com o nome da entrada | Se tiver algum ícone com o código da entrada |
 
 |Teste| Caso de teste | Entrada | Saída esperada |
-|--|--|--|
+|--|--|--|--|
 |getDefaultGroupColorsTest| 1 | - | Color.web("#8a8a8a") |
 |findIconTest| 2 | code = "MOLECULE", color = Color.web("#8a8a8a") | Optional[org.jabref.gui.icon.InternalMaterialDesignIcon@ |
 |findIconTest| 3 | code = "", color = Color.web("#8a8a8a") | Optional.empty |
